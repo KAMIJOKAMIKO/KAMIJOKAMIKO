@@ -12,9 +12,10 @@
 
 ### 👋 关于我 · About Me
 
-🧬 **生物科研人**，日常写点 Python 小工具解决实际问题。
-🎮 **普通游戏玩家**，回合制、动作类或视觉小说各类√，顺便琢磨背后的战斗机制和数值逻辑，做点考据。
-🧪 目前在往游戏测试 / 测开方向学习，业余做一些自动化测试、配表检查和数值模拟相关的小项目。
+- 🧬 生物科研狗，日常跟AI写点 Python 小工具解决实际问题。
+- 🎮 普通游戏玩家，魂、二游、视觉小说等各类√，顺便琢磨背后的战斗机制和数值逻辑，偶尔做点考据。
+- 🧪 目前在往游戏测试 / 测开方向学习，业余做一些自动化测试、配表检查和数值模拟相关的小项目。
+- 📂 近期在维护：[`immuno-rail-qa`](https://github.com/KAMIJOKAMIKO/immuno-rail-qa) 和 [`gametable-qa-lint`](https://github.com/KAMIJOKAMIKO/gametable-qa-lint)。
 ---
 
 ### 🚀 精选项目 · Featured Projects
